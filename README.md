@@ -7,7 +7,6 @@
 | **Produk** | BRImo (BRI Mobile), aplikasi mobile banking Bank BRI |
 | **Status** | Draft v2 (proyek akademik, bukan dokumen resmi Bank BRI) |
 | **Link website** |  http://brimo-prd-only.free.nf|
-| **Prototype klik (Worksheet 12)** | [ISI LINK GITHUB PAGES] |
 | **Sumber** | Worksheet 8 (UX Requirements), yang merangkum Worksheet 2, 3, 5, 6, 7 |
 
 ## 1. Latar Belakang dan Masalah
